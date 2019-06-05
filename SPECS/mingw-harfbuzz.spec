@@ -13,7 +13,7 @@ Source0:        http://www.freedesktop.org/software/harfbuzz/release/harfbuzz-%{
 Patch0:         harfbuzz-enable-delayload-freetype.patch
 
 BuildArch:      noarch
-ExclusiveArch:  %{ix86} x86_64
+ExclusiveArch:  %{ix86} x86_64 %{arm}
 
 BuildRequires:  mingw32-filesystem >= 95
 BuildRequires:  mingw32-gcc
